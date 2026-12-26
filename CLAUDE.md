@@ -62,3 +62,7 @@ Each of these can be a `.json` or a `.js` file. Use `.js` when the data needs re
 2. Add positive and negative tests in `tests/test_suite/{positive,negative}/your_rule/`
 3. Add the type to `RuleTypes` in `types/index.d.ts` (the snake_case name only), assertions to `test-types.ts` and the rule to the schema of `test-types-strict.ts`
 4. Document the rule in `README.md` (table of contents, overview table and a section) and in `CHANGELOG.md`
+
+## Release
+
+Bump `version` in `package.json` and `package-lock.json`, add it to `CHANGELOG.md`, commit, tag `vX.Y.Z` and push. The tag starts `.github/workflows/publish.yml`, which publishes to npm.
