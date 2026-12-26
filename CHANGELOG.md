@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.7.1] - 2026-12-26
+
+### Changed
+
+- No changes in the code. Releases are published from GitHub Actions, so npm shows the provenance of the package: the commit and the workflow it was built from
+
 ## [1.7.0] - 2026-10-23
 
 ### Changed
